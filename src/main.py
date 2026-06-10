@@ -19,3 +19,6 @@ def read_root():
 def chat(request: ChatRequest):
     return ChatResponse(response=f"You said: {request.prompt}")
 
+@app.get("/health")
+def health():
+    return {"status": "ok"}
